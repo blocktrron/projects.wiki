@@ -1,0 +1,5 @@
+ - oob3: Starkenburg
+ - oob8: GGW3
+ - oob12: HH36
+ - oob13: not-in-use
+ - oob14: not-in-use
