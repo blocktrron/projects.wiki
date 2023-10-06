@@ -40,6 +40,8 @@ uci set network.lan.proto='dhcp'
 uci set network.lan.peerdns='0'
 uci set network.lan.defaultroute='0'
 
+# Disable NTP
+uci set system.ntp.enabled='0'
 
 # Delete LAN and WAN zones
 uci delete firewall.@zone[0]
