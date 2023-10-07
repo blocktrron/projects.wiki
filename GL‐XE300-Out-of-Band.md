@@ -118,3 +118,16 @@ Host ffda-oob
 ```
 picocom -b 115200 /dev/ttyUSB1
 ```
+
+# Errata
+## Sterben der PDP session recoverd nicht
+
+Falls PDP session stirbt (SGSN terminiert, Netz geht verloren) bekommt netifd das nicht mit.
+
+Lösung: Aktiv den data-state des modems pollen --> exit 1 lässt netifd das interface restarten
+
+## Endlose connection loop
+
+`sleep 1` nach attach request reicht nicht --> Subsequenter poll liest alten state, script versucht PDP session aufzubauen während das Gerät sucht
+
+Lösung: sleep auf 3 erhöhen. Unklar ob bessere Lösung vorhanden. 
