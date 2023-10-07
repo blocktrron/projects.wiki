@@ -8,7 +8,7 @@ URL: https://firmware-selector.openwrt.org/?version=23.05.0-rc4&target=ath79%2Fn
 ### Installed Packages
 ```
 base-files block-mount busybox ca-bundle dnsmasq dropbear firewall4 fstools kmod-ath9k kmod-gpio-button-hotplug kmod-nft-offload kmod-usb-net-qmi-wwan kmod-usb-serial-ch341 kmod-usb2 libc libgcc libustream-mbedtls logd mtd netifd nftables odhcp6c odhcpd-ipv6only opkg ppp ppp-mod-pppoe procd procd-seccomp procd-ujail swconfig uboot-envtools uci uclient-fetch uqmi urandom-seed urngd wpad-basic-mbedtls
-kmod-usb-serial-pl2303 kmod-usb-serial-cp210x kmod-usb-serial-ftdi luci luci-proto-qmi picocom gl-puli-mcu
+kmod-usb-serial-pl2303 kmod-usb-serial-cp210x kmod-usb-serial-ftdi luci luci-proto-qmi picocom gl-puli-mcu kmod-usb-serial-option
 ```
 
 ### Script to run on first boot (uci-defaults)
