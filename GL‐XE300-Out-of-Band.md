@@ -1,7 +1,7 @@
 # GL-XE300 OOB anleitung
 ## Image generieren
 
-URL: https://firmware-selector.openwrt.org/?version=23.05.0-rc4&target=ath79%2Fnand&id=glinet_gl-xe300
+URL: https://firmware-selector.openwrt.org/?version=23.05.2&target=ath79%2Fnand&id=glinet_gl-xe300
 
 `Customize installed packages and/or first boot script` auswählen. Felder wie folgt füllen:
 
