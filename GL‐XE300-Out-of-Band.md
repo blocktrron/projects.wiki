@@ -3,7 +3,7 @@
 
 URL: https://firmware-selector.openwrt.org/?version=23.05.2&target=ath79%2Fnand&id=glinet_gl-xe300
 
-`Customize installed packages and/or first boot script` auswählen. Felder wie folgt füllen:
+`Customize installed packages and/or first boot script` (Installierte Pakete anpassen und/oder des ersten Boot-Skripts) auswählen. Felder wie folgt füllen:
 
 ### Installed Packages
 ```
@@ -79,11 +79,41 @@ uci commit
 ## Installationsanleitung
 ```
 1. Press and hold reset and power buttons simultaneously
-2. Wait for the LAN led to blink 5 times
+2. Wait for the LAN led to blink 5 times (Exactly 5!)
 3. Release reset and power buttons
 4. The rescue page is accessible via http://192.168.1.1
 5. Select the OpenWrt factory image and start upgrade
 6. Wait for the router to flash new firmware and reboot
+```
+
+
+## Verbindung zum OBB aufbauen
+
+### SSH Host config
+Zur Nutzung muss auf dem lokalen Rechner die Datei .ssh/config folgender Eintrag gemact werden:
+
+```
+Host ffda-oob-10.170.74.116
+     User root
+     Hostname 10.170.74.116
+     ProxyJump ffda-oob
+
+Host ffda-oob
+     User root
+     Hostname oob.ffda.io
+     IdentityFile ~/.ssh/id_ed25519_ffda
+```
+### ssh Verbindung aufbauen
+ssh -J jump@oob.ffda.io [IP des OBB Gerätes] 
+
+### Vom OBB Gerät zum angeschlossenen Switch/anderes Gerät über Serielles Kabel
+
+## Verwenden der OOB serial auf dem Gerät
+
+```
+picocom -b 115200 /dev/ttyUSB1
+bzw. 9600 für Switches
+Über dmesg lässt sich der korrekte tty Port ermitteln 
 ```
 
 ## Known issues
@@ -98,35 +128,14 @@ OpenWrt geht bei einer Network Registration denial automatisch in einen failed s
 
 Lösung: Jemand muss einen retry option dafür bauen, dass er retried.
 
-
-
-## SSH Host config
-```
-Host ffda-oob-10.170.74.116
-     User root
-     Hostname 10.170.74.116
-     ProxyJump ffda-oob
-
-Host ffda-oob
-     User root
-     Hostname oob.ffda.io
-     IdentityFile ~/.ssh/id_ed25519_ffda
-```
-
-## Verwenden der OOB serial auf dem Gerät
-
-```
-picocom -b 115200 /dev/ttyUSB1
-```
-
-# Errata
-## Sterben der PDP session recoverd nicht
+### Errata
+#### Sterben der PDP session recoverd nicht
 
 Falls PDP session stirbt (SGSN terminiert, Netz geht verloren) bekommt netifd das nicht mit.
 
 Lösung: Aktiv den data-state des modems pollen --> exit 1 lässt netifd das interface restarten
 
-## Endlose connection loop
+### Endlose connection loop
 
 `sleep 1` nach attach request reicht nicht --> Subsequenter poll liest alten state, script versucht PDP session aufzubauen während das Gerät sucht
 
