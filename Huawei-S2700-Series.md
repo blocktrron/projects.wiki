@@ -196,6 +196,15 @@ port trunk allow-pass vlan all
 quit
 
 ```
+### Configure Switch IPAdress at VLAN 100
+```
+system-view
+interface vlanif 100
+ip address 10.1.0.10 24
+quit
+quit
+save
+```
 
 #### 4. Save configuration
 
