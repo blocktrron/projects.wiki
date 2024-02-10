@@ -125,6 +125,9 @@ vlan 40
 port Ethernet 0/0/37 to 0/0/40
 quit
 
+vlan 100
+quit
+
 ```
 
 ### Create Port-VLAN mapping
