@@ -74,7 +74,7 @@ uci set firewall.rule_dhcp.family='ipv4'
 
 uci commit
 
-echo "0 5 * * *	/sbin/reboot" > /etc/crontabs/root
+echo "0 */24 * * *	/sbin/reboot" > /etc/crontabs/root
 ```
 
 
