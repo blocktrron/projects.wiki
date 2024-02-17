@@ -118,6 +118,25 @@ bzw. 9600 für Switches
 Über dmesg lässt sich der korrekte tty Port ermitteln 
 ```
 
+## Frequent issues
+### Modem can not connect
+
+Modem might not be able to connect if GL.iNet Firmware was used prior.
+
+Open ´/dev/ttyUSB3´ with picocom and execute the nvrestore commands
+
+```
+AT+QCFG=“nvrestore”,0
+``` 
+
+if this doesn't work, try
+
+```
+AT+QPRTPARA=3
+```
+
+Source: https://forums.quectel.com/t/bg96-at-command-to-reset-non-volatile-settings-to-default/3358
+
 ## Known issues
 Carrier muss manuell auf DTAG gesetzt werden. Workaround für 1nce steering. Siehe 1nce FAQ:
 
