@@ -7,18 +7,18 @@
 
 ## Instructions
 
-1. Download the Factory-Initramfs image.
+1. Download the Factory-Initramfs image. (https://github.com/blocktrron/openwrt-asus-filogic-factory/releases/download/filogic-v1/openwrt-mediatek-filogic-asus_tuf-ax4200-initramfs-kernel.bin)
    Place it into a web-server directory root as openwrt.bin.
    
    ```
-   $ mkdir -p /tmp/openwrt-webroot
-   $ cp <openwrt-factory-initramfs> /tmp/openwrt-webroot/openwrt.bin
-   $ python3 -m http.server -d /tmp/openwrt-webroot 8080
+   mkdir -p /tmp/openwrt-webroot
+   cp openwrt-mediatek-filogic-asus_tuf-ax4200-initramfs-kernel.bin /tmp/openwrt-webroot/openwrt.bin
+   python3 -m http.server -d /tmp/openwrt-webroot 8080
    ```
    
 2. Open the router configuration page. Complete the first-time setup wizard.
    Enable SSH Access (with Password-Login) on the Router.
-   Find this Setting at Administration --> System
+   Find this Setting at Administration --> System --> Service --> Enable ssh (LAN Only)
    
     SSH-Port 22
 
@@ -30,6 +30,7 @@
 4. Modify the `/etc/hosts` file using `vi` on the device.
    Add an entry to the bottom of the file that resolves to the computer serving the factory-initramfs image.
    Name the DNS name `openwrtimage.lan`
+   (192.168.50.196 openwrtimage.lan)
 
 5. Transfer the OpenWrt factory-initramfs to the device by downloading it from the http server using wget
    ```
@@ -51,13 +52,17 @@
 
 9. Power-Cycle your router.
 
-10. Transfer the OpenWrt sysupgrade image to the router using `scp`.
+10. Download firmwareimage of your local Freifunk Comunity, rename it to openwrt-sysupgrade.bin
+
+11. At your local PC - Transfer the OpenWrt sysupgrade image to the router using `scp`.
 
     ```
-    $ scp -O /path/to/<openwrt-sysupgrade.bin> root@192.168.1.1:/tmp
+    $ scp -O /path/to/openwrt-sysupgrade.bin root@192.168.1.1:/tmp
     ```
 
-11. Install OpenWrt persistently using `sysupgrade`.
+12. connect to the router with ssh root@192.168.1.1
+
+13. Install OpenWrt persistently using `sysupgrade`.
 
     ```
     $ sysupgrade -n /tmp/<openwrt-sysupgrade.bin>
