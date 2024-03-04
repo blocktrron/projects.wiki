@@ -7,7 +7,7 @@
 
 ## Instructions
 
-1. Download the Factory-Initramfs image. (https://github.com/blocktrron/openwrt-asus-filogic-factory/releases/download/filogic-v1/openwrt-mediatek-filogic-asus_tuf-ax4200-initramfs-kernel.bin)
+1. [Download the Factory-Initramfs image](https://github.com/blocktrron/openwrt-asus-filogic-factory/releases/download/filogic-v1/openwrt-mediatek-filogic-asus_tuf-ax4200-initramfs-kernel.bin).
    Place it into a web-server directory root as openwrt.bin.
    
    ```
@@ -17,20 +17,29 @@
    ```
    
 2. Open the router configuration page. Complete the first-time setup wizard.
-   Enable SSH Access (with Password-Login) on the Router.
+
+   Enable SSH Access (with Password-Login) on the Router
+
    Find this Setting at Administration --> System --> Service --> Enable ssh (LAN Only)
-   
-    SSH-Port 22
+
+   Make sure the SSH-Port is set to `22`
 
 3. Connect to the device using ssh (replace admin with the username you just configured)
    ```
-   $ ssh admin@192.168.50.1
+   ssh admin@192.168.50.1
    ```
 
 4. Modify the `/etc/hosts` file using `vi` on the device.
    Add an entry to the bottom of the file that resolves to the computer serving the factory-initramfs image.
+
    Name the DNS name `openwrtimage.lan`
-   (192.168.50.196 openwrtimage.lan)
+   
+
+   Example for `192.168.50.196`:
+
+   ```
+   192.168.50.196 openwrtimage.lan
+   ```
 
 5. Transfer the OpenWrt factory-initramfs to the device by downloading it from the http server using wget
    ```
@@ -40,14 +49,14 @@
 7. Erase the linux-partition
 
    ```
-   $ mtd-erase -d linux
+   mtd-erase -d linux
    ```
    
 
 8. Write OpenWrt to the `linux` partition
 
    ```
-   $ mtd-write -i /tmp/openwrt.bin -d linux
+   mtd-write -i /tmp/openwrt.bin -d linux
    ```
 
 9. Power-Cycle your router.
@@ -57,7 +66,7 @@
 11. At your local PC - Transfer the OpenWrt sysupgrade image to the router using `scp`.
 
     ```
-    $ scp -O /path/to/openwrt-sysupgrade.bin root@192.168.1.1:/tmp
+    scp -O /path/to/openwrt-sysupgrade.bin root@192.168.1.1:/tmp
     ```
 
 12. connect to the router with ssh root@192.168.1.1
@@ -65,5 +74,5 @@
 13. Install OpenWrt persistently using `sysupgrade`.
 
     ```
-    $ sysupgrade -n /tmp/<openwrt-sysupgrade.bin>
+    sysupgrade -n /tmp/<openwrt-sysupgrade.bin>
     ```
