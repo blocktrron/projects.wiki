@@ -22,7 +22,7 @@
    
     SSH-Port 22
 
-3. Connect to the device using ssh
+3. Connect to the device using ssh (replace admin with the username you just configured)
    ```
    $ ssh admin@192.168.50.1
    ```
