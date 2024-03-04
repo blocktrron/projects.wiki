@@ -1,9 +1,13 @@
 # Asus Filogic Factory Image
-
+...
 ## Supported devices
 
  - TUF-AX4200
 
+## General information
+
+IP-Adress of device with stock firmware:    192.168.50.1
+IP-Adress of device with freifunk firmware: 192.168.1.1
 
 ## Instructions
 
