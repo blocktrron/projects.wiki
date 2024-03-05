@@ -1,5 +1,5 @@
 ## Uplink
-Auf der Jugendhausseite geht ist der Uplink über DSL, auf der anderen Seite über die Schule(?).
+Auf der Jugendhausseite geht ist der Uplink über DSL, auf der anderen Seite über die Schul IT.
 ## Switche
 
 ## APs
