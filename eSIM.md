@@ -20,6 +20,25 @@
  - Successor to M2M
  - Allows remote provisioning
 
+# eSIM with Quectel modems
+
+## Precautions
+Modem will kick down the SIM card once profiles are swapped. Ensure SIM Recovery is activated:
+
+```
+AT+QCFG="siminvalirecovery",1,5,255
+AT+CFUN=1,1
+```
+
+## Use lpac
+
+```
+export APDU_INTERFACE=/usr/lib/lpac/libapduinterface_at.so
+export AT_DEVICE=/dev/ttyUSB3
+export HTTP_INTERFACE=/usr/lib/lpac/libhttpinterface_curl.so
+```
+
+
 # Links
 
  - Specifications: https://www.gsma.com/esim/esim-specification/
