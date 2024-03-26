@@ -33,9 +33,8 @@ AT+CFUN=1,1
 ## Use lpac
 
 ```
-export APDU_INTERFACE=/usr/lib/lpac/libapduinterface_at.so
+export LPAC_APU=at
 export AT_DEVICE=/dev/ttyUSB3
-export HTTP_INTERFACE=/usr/lib/lpac/libhttpinterface_curl.so
 ```
 
 
