@@ -55,21 +55,20 @@ Datum der Firmware: 03.09.2022
  - Befehle über die Serielle absetzen
      - mit at <ENTER> lässt sich prüfen, ob die Verbindung funktioniert (OK muss zurück kommen)
 
-     - Aktivieren der ADB Shell: at+qcfg="usbcfg",0x2C7C,0x0801,1,1,1,1,1,1,0
-     - Neustart des Modems mit at+cfun=1,1
+     - Aktivieren der ADB Shell: `at+qcfg="usbcfg",0x2C7C,0x0801,1,1,1,1,1,1,0`
+     - Neustart des Modems mit `at+cfun=1,1`
 
-     - AT+CGDCONT?   Dient der Abfrage der aktuellen APN Konfiguration, welche je nach zu nutzendem Provider abgefragt werden muss.
+     - `AT+CGDCONT?`   Dient der Abfrage der aktuellen APN Konfiguration, welche je nach zu nutzendem Provider abgefragt werden muss.
 
-     - Status Internetverbindung: at+cereg?
-           +CEREG: 0,0 - nicht registriert nicht versucht zu verbinden
+     - Status Internetverbindung: `at+cereg?`
+          - `+CEREG: 0,0` - nicht registriert nicht versucht zu verbinden
 
      - mit der Simkarte interagieren:
-          at+cimi
-          Imsi kommt zurück
+          - `at+cimi` - Imsi kommt zurück
 
- - ADB shell starten (sudo apt install adb falls die adb shell noch nicht installiert ist
-      - sudo adb shell
-      - vi /etc/config/.glbcfg editieren Hybrid apn ändern
-             - Neu: ARC_USB_DONGLE_Apn=internet.v6.telekom
+ - ADB shell starten (`sudo apt install adb` falls die adb shell noch nicht installiert ist
+      - `sudo adb shell`
+      - `vi /etc/config/.glbcfg` editieren Hybrid apn ändern
+             - Neu: `ARC_USB_DONGLE_Apn=internet.v6.telekom`
 
 Nach einem Neustart sollte alles gehen
