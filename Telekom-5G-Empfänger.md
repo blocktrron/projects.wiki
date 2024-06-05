@@ -50,7 +50,7 @@ Datum der Firmware: 03.09.2022
      - Damit lässt sich identifizieren, ob man mit dem richtigen Gerät verbunden ist.
 
      - Mit picocom lässt sich gut eine Verbindung von der Console aus realisieren.
-            - z.B. picocom /dev/ttyUSB3 -b 19200
+            - z.B. `sudo picocom /dev/ttyUSB3 -b 19200`
 
  - Befehle über die Serielle absetzen
      - mit at <ENTER> lässt sich prüfen, ob die Verbindung funktioniert (OK muss zurück kommen)
@@ -65,6 +65,9 @@ Datum der Firmware: 03.09.2022
 
      - mit der Simkarte interagieren:
           - `at+cimi` - Imsi kommt zurück
+
+     - PIN auf für die Simkarte eingeben:
+          - `at+CPIN="1234"`
 
  - ADB shell starten (`sudo apt install adb` falls die adb shell noch nicht installiert ist
       - `sudo adb shell`
