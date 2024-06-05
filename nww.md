@@ -1,9 +1,9 @@
 ## Uplink
-Aktuell 5G über die Telekom
+100 mbit DSL über Entega
 ## Switche
 
 ## APs
-Aktuell ist ein WS-AP3610 offline, Pilz kümmert sich darum
+Größtenteils WS-AP3610
 ## Verkabelung
 
 ## Offloader 
