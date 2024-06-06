@@ -4,7 +4,7 @@ sudo picocom --b 115200 /dev/ttyUSB0
 ```
 ## Login
 user: `cisco` password: `cisco`
-2. ` Please change your password from the default settings. Please change the password for better protection of your network. Do you want to change the password? `
+` Please change your password from the default settings. Please change the password for better protection of your network. Do you want to change the password? `
 `N`
 Das einfügen:
 ```
