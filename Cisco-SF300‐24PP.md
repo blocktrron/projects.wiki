@@ -6,6 +6,7 @@ sudo picocom --b 115200 /dev/ttyUSB0
 user: `cisco` password: `cisco`
 ` Please change your password from the default settings. Please change the password for better protection of your network. Do you want to change the password? `
 `N`
+## Config
 Das einfügen:
 ```
 conf t
