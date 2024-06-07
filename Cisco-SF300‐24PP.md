@@ -46,6 +46,27 @@ copy running-config startup-config
 ## Erklärung der Commands
 `conf t` wechselt in den Konfigurationsmodus
 
-`no password complexity enable` deaktiviert die Vorraussetzungen für Passwörter, dardurch ist das Passwort `Freifunk`möglich
+`no password complexity enable` deaktiviert die Vorraussetzungen für Passwörter, dardurch ist das Passwort `Freifunk`möglich.
 
+`line console` geht in die Konfigurationseinstellungen für den Zugriff über Seriell.
 
+`line ssh` macht das gleiche für SSH.
+
+Mit `vlan 10`wird das VLAN 10 angelegt.
+
+`interface range fa1-12` kann man die Ports FastEthernet1-12 auf einmal konfigurieren.
+
+`switchport mode accsess` schaltet die Ports in den accsess modus.
+
+`switchport access vlan 10`legt das VLAN 10 fest
+
+`no sh`schaletet die Ports ein, `sh` würde die Ports ausschalten.
+
+`switchport mode trunk`schaletet die Ports in den Trunk-Modus, damit kann man mehrere VLAN über ein Interface übertragen.
+`switchport trunk allowed vlan add all` fügt alle VLANs dem Trunk hinzu
+
+`interface vlan 100`legt ein Layer 3 VLAN an und geht in die Konfiguration für dieses.
+
+`ip address 10.1.0.10 /24` legt die IPv4-Adresse für dieses Interface fest.
+
+`copy running-config startup-config` kopiert die Konfiguration auf den Speicher
