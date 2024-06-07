@@ -43,3 +43,9 @@ exit
 exit
 copy running-config startup-config
 ```
+## Erklärung der Commands
+`conf t` wechselt in den Konfigurationsmodus
+
+`no password complexity enable` deaktiviert die Vorraussetzungen für Passwörter, dardurch ist das Passwort `Freifunk`möglich
+
+
