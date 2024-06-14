@@ -9,14 +9,14 @@
 1. Obtain Bootloader. Cut from dump of complete flash:
 
 ```bash
-$ sha256sum apboot-unlocked.bin
-69e45b047de07ceeeb4a3daec6232ba2902acea8806075af80c2725ea52298a5  apboot-unlocked.bin
+$ sha256sum AP11-2023-spi-f061c0c4c850.patched-alex.bin
+4ca6d50359787bc9767c6f59731e70cf974a00b8f8e89c51b207c9f42769927d  AP11-2023-spi-f061c0c4c850.patched-alex.bin 
 $ dd if=AP11-2023-spi-f061c0c4c850.patched-alex.bin of=apboot-unlocked.bin bs=983040 skip=1 count=1
 1+0 records in
 1+0 records out
 983040 bytes (983 kB, 960 KiB) copied, 0.00188398 s, 522 MB/s
-$ sha256sum AP11-2023-spi-f061c0c4c850.patched-alex.bin
-4ca6d50359787bc9767c6f59731e70cf974a00b8f8e89c51b207c9f42769927d  AP11-2023-spi-f061c0c4c850.patched-alex.bin 
+$ sha256sum apboot-unlocked.bin
+69e45b047de07ceeeb4a3daec6232ba2902acea8806075af80c2725ea52298a5  apboot-unlocked.bin
 ```
 
 2. Transfer to device
