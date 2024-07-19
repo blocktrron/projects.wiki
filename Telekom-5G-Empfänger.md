@@ -73,5 +73,12 @@ Datum der Firmware: 03.09.2022
       - `sudo adb shell`
       - `vi /etc/config/.glbcfg` editieren Hybrid apn ändern
              - Neu: `ARC_USB_DONGLE_Apn=internet.v6.telekom`
+             - Neu: `ARC_USB_DONGLE_PinCode=1234`
+               - Nur wenn SIM Karte über eine PIN verfügt.
+ - Nach einem Neustart sollte alles gehen
+   - WICHTIG: Neustart muss durch Powercycle gemacht werden (Nicht über WebUI / ADB)
 
-Nach einem Neustart sollte alles gehen
+
+### Factory Reset
+
+Nach einem Factory Reset in der Telekom Firmware muss das Gerät einmalig über die Web-UI beu gestartet werden. Ansonsten sind in der `.glbcfg` Datei nicht die Gerätespezifischen einstellungen für den 5G Betrieb.
