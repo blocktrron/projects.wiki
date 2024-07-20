@@ -1,5 +1,16 @@
  - oob3: Starkenburg
  - oob8: GGW3
  - oob12: HH36
- - oob13: not-in-use
+ - oob13: Kelly - Gebäude 4164 - Raum 214
  - oob14: not-in-use
+
+# TODO
+ - Kelly, 3* OOB
+ - Villa Tann
+ - NWW, (Keller, Dach, Nebengebäude)
+ - Bismarkstraße
+ - Holzhof, OG
+ - GGW3, Seitengebäude
+ - Haasstraße
+ - Tagungshotel
+ - Starkenburg, Serverraum 2.
