@@ -19,10 +19,6 @@ Gerät nicht mit einer Hybridsimkarte starten, da danach die Firmware geupdatet 
 Autoupdate deaktivieren
 SIM Pin einspeichern
 APN einstellen
-APN Typ muss auf IPv6 gesetzt sein. Das Gerät unterstützt nur IPv6 only!
-APN: internet.v6.telekom
-Herausforderung: die Einstellungen werden ggf. wieder vergessen!
- -> ADB Shell für persistente Änderung genutzt
 
 ### Getestet mit:
 Ihr Geräte-Modell: 5G-Empfänger SE
@@ -31,18 +27,21 @@ Datum der Firmware: 03.09.2022
 
 
 ### Schritt für Schritt
+#### Präambel
  - 5G Empfänger aufschrauben, um an den USB Port zu kommen.
 
- - Mitgelieferten POE anschließen,
+ - Mitgelieferten PoE Adapter anschließen,
      - Link Port an den Laptop
      - Power Port an den 5G Empfänger
      - Strom an POE Adapter anschließen
      - Standard USB Kabel (USB entsprechend eigenem Laptop zu Micro USB am 5G Empfänger) verbinden
 
- - Autoupdate deaktivieren.
-     - Weboberfläche der Telekom (http://192.168.225.1/) aufrufen
-     - System auswählen
-     - autoupdate deaktivieren
+#### Autoupdate Deaktivieren
+ - Weboberfläche der Telekom (http://192.168.225.1/) aufrufen
+ - System auswählen
+ - Autoupdate deaktivieren
+
+#### ADB Shell aktivieren
 
  - Aufbauen einer Seriellen Verbindung
      - Cutecom hilft schnell über die grafische Benutzeroberfläche den richtigen USB Port zu finden.
@@ -52,35 +51,45 @@ Datum der Firmware: 03.09.2022
      - Mit picocom lässt sich gut eine Verbindung von der Console aus realisieren.
             - z.B. `sudo picocom /dev/ttyUSB3 -b 19200`
 
- - Befehle über die Serielle absetzen
-     - mit at <ENTER> lässt sich prüfen, ob die Verbindung funktioniert (OK muss zurück kommen)
-
+ - AT Commands absetzen
+     - Mit `AT` <ENTER> lässt sich prüfen, ob die Verbindung funktioniert (OK muss zurück kommen)
      - Aktivieren der ADB Shell: `at+qcfg="usbcfg",0x2C7C,0x0801,1,1,1,1,1,1,0`
      - Neustart des Modems mit `at+cfun=1,1`
 
-     - `AT+CGDCONT?`   Dient der Abfrage der aktuellen APN Konfiguration, welche je nach zu nutzendem Provider abgefragt werden muss.
+#### Persistente Konfiguration schreiben
 
-     - Status Internetverbindung: `at+cereg?`
-          - `+CEREG: 0,0` - nicht registriert nicht versucht zu verbinden
+ADB muss hierfür installiert sein.
 
-     - mit der Simkarte interagieren:
-          - `at+cimi` - Imsi kommt zurück
+Debian: `sudo apt install adb`
 
-     - PIN auf für die Simkarte eingeben:
-          - `at+CPIN="1234"`
-
- - ADB shell starten (`sudo apt install adb` falls die adb shell noch nicht installiert ist
-      - `sudo adb shell`
-      - `vi /etc/config/.glbcfg` editieren Hybrid apn ändern
-             - Neu: `ARC_USB_DONGLE_Apn=internet.telekom`
-             - Neu: `ARC_USB_DONGLE_PinCode=1234`
-               - Nur wenn SIM Karte über eine PIN verfügt.
-             - Neu: `ARC_USB_DONGLE_IpType=3`
-               - Ändert APN Typ auf IPv4v6 (1: IPv4 only 2: IPv6 only)
+- ADB Shell mit `sudo adb shell` starten
+- `/etc/config/.glbcfg` editieren (`vi /etc/config/.glbcfg`)
+  - Neu: `ARC_USB_DONGLE_Apn=internet.telekom`
+  - Neu: `ARC_USB_DONGLE_PinCode=1234`
+    - Nur wenn SIM Karte über eine PIN verfügt.
+  - Neu: `ARC_USB_DONGLE_IpType=3`
+    - Ändert APN Typ auf IPv4v6 (1: IPv4 only 2: IPv6 only)
  - Nach einem Neustart sollte alles gehen
    - WICHTIG: Neustart muss durch Powercycle gemacht werden (Nicht über WebUI / ADB)
 
 
+#### Telnet aktivieren
+
+ - `vi /etc/init.post_boot.sh`
+ - Ganz am Ende hinzufügen: `/usr/sbin/telnetd -p 2323 -l /bin/bash &`
+
+
 ### Factory Reset
 
-Nach einem Factory Reset in der Telekom Firmware muss das Gerät einmalig über die Web-UI beu gestartet werden. Ansonsten sind in der `.glbcfg` Datei nicht die Gerätespezifischen einstellungen für den 5G Betrieb.
+Nach einem Factory Reset in der Telekom Firmware muss das Gerät einmalig über die Web-UI neu gestartet werden.
+Ansonsten sind in der `.glbcfg` Datei nicht die Gerätespezifischen einstellungen für den 5G Betrieb.
+
+
+### AT Befehle
+
+| Befehl | Beschreibung |
+| ------ | ------------ |
+| `AT+CGDCONT?` | Dient der Abfrage der aktuellen APN Konfiguration, welche je nach zu nutzendem Provider abgefragt werden muss. |
+| `at+cereg?` | Status Mobilfunkverbindung (`+CEREG: 0,0` - nicht registriert nicht versucht zu verbinden) |
+| `at+cimi` | IMSI der SIM Karte |
+| `at+CPIN="1234"` | PIN der SIM Karte eingeben |
