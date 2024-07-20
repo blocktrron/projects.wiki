@@ -72,9 +72,11 @@ Datum der Firmware: 03.09.2022
  - ADB shell starten (`sudo apt install adb` falls die adb shell noch nicht installiert ist
       - `sudo adb shell`
       - `vi /etc/config/.glbcfg` editieren Hybrid apn ändern
-             - Neu: `ARC_USB_DONGLE_Apn=internet.v6.telekom`
+             - Neu: `ARC_USB_DONGLE_Apn=internet.telekom`
              - Neu: `ARC_USB_DONGLE_PinCode=1234`
                - Nur wenn SIM Karte über eine PIN verfügt.
+             - Neu: `ARC_USB_DONGLE_IpType=3`
+               - Ändert APN Typ auf IPv4v6 (1: IPv4 only 2: IPv6 only)
  - Nach einem Neustart sollte alles gehen
    - WICHTIG: Neustart muss durch Powercycle gemacht werden (Nicht über WebUI / ADB)
 
