@@ -76,7 +76,7 @@ Debian: `sudo apt install adb`
 #### Telnet aktivieren
 
  - `vi /etc/init.post_boot.sh`
- - Ganz am Ende hinzufügen: `/usr/sbin/telnetd -p 2323 -l /bin/bash &`
+ - Ganz am Ende hinzufügen: `/usr/sbin/telnetd -l /bin/bash -p 2323`
 
 
 ### Factory Reset
