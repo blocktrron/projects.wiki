@@ -69,6 +69,8 @@ Debian: `sudo apt install adb`
     - Nur wenn SIM Karte über eine PIN verfügt.
   - Neu: `ARC_USB_DONGLE_IpType=3`
     - Ändert APN Typ auf IPv4v6 (1: IPv4 only 2: IPv6 only)
+  - Neu: `ARC_PROJ_AutoFW_Enable=0`
+    - Deaktiviert automatische Firmware updates
  - Nach einem Neustart sollte alles gehen
    - WICHTIG: Neustart muss durch Powercycle gemacht werden (Nicht über WebUI / ADB)
 
