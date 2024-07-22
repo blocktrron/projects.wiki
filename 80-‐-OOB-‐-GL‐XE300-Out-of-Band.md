@@ -1,4 +1,9 @@
 # GL-XE300 OOB anleitung
+
+## Image herunterladen
+
+For your pleasure: https://files.darmstadt.freifunk.net/s/sck5ftycJcnNPW7
+
 ## Image generieren
 
 URL: https://firmware-selector.openwrt.org/?version=23.05.2&target=ath79%2Fnand&id=glinet_gl-xe300
