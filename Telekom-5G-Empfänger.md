@@ -80,9 +80,11 @@ Debian: `sudo apt install adb`
  - `vi /etc/init.post_boot.sh`
  - Ganz am Ende hinzufügen: `/usr/sbin/telnetd -l /bin/bash -p 2323`
 
+Damit sollte alles abgeschlossen sein.
 
 ### Factory Reset
 
+Der Factory Reset hat eine Besonderheit:
 Nach einem Factory Reset in der Telekom Firmware muss das Gerät einmalig über die Web-UI neu gestartet werden.
 Ansonsten sind in der `.glbcfg` Datei nicht die Gerätespezifischen einstellungen für den 5G Betrieb.
 
