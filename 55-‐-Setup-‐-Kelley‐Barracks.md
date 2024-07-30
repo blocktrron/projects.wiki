@@ -5,7 +5,7 @@
 ssh -J ffda-oob root@10.170.74.210
 picocom -b 9600 /dev/ttyUSB1
 admin
-# gopass show projects/kelley/switchs/admin
+vqfpnjEMbb5NpiMSPjPm
 reset
 y
 y
