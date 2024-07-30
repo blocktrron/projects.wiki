@@ -3,6 +3,17 @@
 - Existing interface roles have to be removed if any of the assigned ports are remapped
   - Example: When re-assigning `lan1`, the role of the `/lan` pseudointerface have to be removed
 - This does only work for platforms who use DSA for the switch-driver
+- To apply changed config, don't forget to save with `uci commit` and apply with `gluon-reconfigure`
+  - Check the resulting config in `/etc/config/network` and restart the network by executing `reboot` or `/etc/init.d/network restart`
+
+
+# Roles
+
+There exist the following roles
+
+1. `uplink` for the interface which the VPN is established with
+2. `client` for the client network in Gluon
+3. `mesh` for wired mesh
 
 # Example Config
 
@@ -41,3 +52,20 @@ Note the following:
 In this configuration, `lan1` has the VLANs `50` `60` `70` `80` `90` tagged assigned to it.
 
 They are all treated as a single interface mesh-interface, thus not bridging the individual VLANs.
+
+## How-To
+
+### Delete the LAN pseudointerface role
+```
+uci del gluon.iface_lan.role
+```
+
+### Add a new VLAN interface to `lan1`
+```
+uci set gluon.iface_lan_mesh50=interface
+uci set gluon.iface_lan_mesh50.name='lan1.50'
+uci set gluon.iface_lan_mesh50.role='mesh'
+uci commit
+gluon-reconfigure
+/etc/init.d/network restart
+```
