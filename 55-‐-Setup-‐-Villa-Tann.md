@@ -1,6 +1,20 @@
 ## Uplink
 Der Uplink geht über Vodafon DSL/Kabel (100mbit), das Modem liegt bei den Sozialarbeiter:innen, ein Kabel geht davon in den Serverschrank im 1. OG (Rittal Schlüssel). Der Anschluss hatte in letzer Zeit Probleme (Siehe Bild, Februar 2024)
 ![grafik](https://github.com/freifunk-darmstadt/projects/assets/48645439/480d4327-fcf0-4b75-b35b-0c9e5d832d35)
+
+ - Telekom 5G Empfänger
+   - Neustarten über PoE Switch:
+````bash
+ssh -J ffda-oob root@10.170.74.210
+picocom -b 9600 /dev/ttyUSB1
+admin
+# gopass show projects/kelley/switchs/admin
+reset
+y
+y
+# Ca. 5min Warten bis der Switch und der Telekom 5G Empfänger neu gestartet sind.
+````
+
 ## Offloader
 Also Offloader gibt es einen Extreme Networks WS-AP3825i, welcher an einen der Switche und an den Uplink angeschlossen ist.
 ## Switche
