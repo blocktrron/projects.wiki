@@ -5,13 +5,10 @@ Der Uplink geht über Vodafon DSL/Kabel (100mbit), das Modem liegt bei den Sozia
  - Telekom 5G Empfänger
    - Neustarten über PoE Switch:
 ````bash
-ssh -J ffda-oob root@10.170.74.210
+ssh -J ffda-oob root@ffda-oob-villa-tann
 picocom -b 9600 /dev/ttyUSB1
-admin
-# gopass show projects/kelley/switchs/admin
-reset
-y
-y
+Freifunk
+reboot
 # Ca. 5min Warten bis der Switch und der Telekom 5G Empfänger neu gestartet sind.
 ````
 
