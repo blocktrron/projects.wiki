@@ -69,3 +69,33 @@ uci commit
 gluon-reconfigure
 /etc/init.d/network restart
 ```
+
+# Script
+
+```
+#!/bin/sh
+
+# Check if VLAN ID is provided
+if [ -z "$1" ]; then
+  echo "Usage: $0 <INTERFACE> <VLAN_ID>"
+  exit 1
+fi
+
+INTERFACE="$1"
+VLAN_ID="$2"
+
+# Remove the role of the /lan pseudointerface
+uci del gluon.iface_lan.role
+
+# Add a new VLAN interface to the identified interface
+uci set gluon.iface_lan_mesh${VLAN_ID}=interface
+uci set gluon.iface_lan_mesh${VLAN_ID}.name="${INTERFACE}.${VLAN_ID}"
+uci set gluon.iface_lan_mesh${VLAN_ID}.role='mesh'
+
+# Commit the changes and reconfigure the network
+uci commit
+gluon-reconfigure
+/etc/init.d/network restart
+
+echo "VLAN ${VLAN_ID} added to ${INTERFACE} and network reconfigured."
+```
