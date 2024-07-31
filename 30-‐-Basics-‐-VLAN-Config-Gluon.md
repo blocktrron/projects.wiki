@@ -75,6 +75,8 @@ gluon-reconfigure
 
 # Script
 
+Do not run this script in setup mode.
+
 ```
 #!/bin/sh
 
