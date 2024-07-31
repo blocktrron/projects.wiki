@@ -1,3 +1,6 @@
+# motivation
+To use to enable gluon based offloaders to support different VLANs, as it may be used at larger networks.
+
 # Important notes
 
 - Existing interface roles have to be removed if any of the assigned ports are remapped
