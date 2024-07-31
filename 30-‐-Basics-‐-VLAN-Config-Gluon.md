@@ -76,7 +76,7 @@ gluon-reconfigure
 #!/bin/sh
 
 # Check if VLAN ID is provided
-if [ -z "$1" ]; then
+if [ -z "$1" ] || [ -z "$2" ]; then
   echo "Usage: $0 <INTERFACE> <VLAN_ID>"
   exit 1
 fi
