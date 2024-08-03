@@ -16,6 +16,7 @@ reboot
 Also Offloader gibt es einen Extreme Networks WS-AP3825i, welcher an einen der Switche und an den Uplink angeschlossen ist.
 ## Switche
 In dem Serverschrank sind zwei Switche von uns, einmal mit und einmal ohne PoE.
+Der Switch ohne POE ist inzwischen ausgeschaltet und nicht mehr im Einsatz. Da wir es sicherlich nicht wieder in den Einsatz bringen bleibt es als Ablagefläche für einen kleineren Switch (Welcher nicht uns gehört und für die Kammeras genutzt wird) liegen.
 ## APs
 In der Villa Tann ist alles mögliche an APs verbaut, die meisten APs sind bei den Bewohner:innen in den Zimmern.
 ## Verkabelung
