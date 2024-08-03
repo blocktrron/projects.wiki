@@ -3,6 +3,10 @@ Der Uplink geht über Vodafon DSL/Kabel (100mbit), das Modem liegt bei den Sozia
 ![grafik](https://github.com/freifunk-darmstadt/projects/assets/48645439/480d4327-fcf0-4b75-b35b-0c9e5d832d35)
 
  - Telekom 5G Empfänger
+Als Uplink wird seit einiger Zeit nur noch der 5G Empfänger genutzt. An der Entstörung der DSL Leitung ist die Stadt dran.
+Der Anschluss des 5G Empfängers erfolgt per Flachbandkabel vom Serverschrank zum Nachbarraum und dort zum Fenster raus.
+Dort ist ein Passive POE Adapter installiert.
+Da er aktuell wagerecht installiert ist, könnte es zu Wasserproblemen kommen. - Sollte bei Gelegenheit korrigiert werden.
    - Neustarten über PoE Switch:
 ````bash
 ssh -J ffda-oob root@ffda-oob-villa-tann
