@@ -28,14 +28,17 @@ interface range fa1-12
 switchport mode accsess
 switchport access vlan 10
 no sh
+exit
 inter range fa12-24
 switchport mode accsess
 switchport access vlan 20
+exit
 no sh
 inter range gi1-4
 switchport mode trunk
 switchport trunk allowed vlan add all
 no sh
+exit
 interface vlan 100
 no sh
 ip address 10.1.0.10 /24
