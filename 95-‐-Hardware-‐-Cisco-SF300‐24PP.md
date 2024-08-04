@@ -32,8 +32,8 @@ exit
 inter range fa12-24
 switchport mode access
 switchport access vlan 20
-exit
 no sh
+exit
 inter range gi1-4
 switchport mode trunk
 switchport trunk allowed vlan add all
