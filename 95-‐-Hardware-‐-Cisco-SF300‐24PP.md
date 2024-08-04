@@ -1,8 +1,3 @@
-## To:do
-Password ist immernoch cisco/cisco
-
-Auf diesm Switch hier issues mit dem einfügen, mit anderen testen
-
 ## Picocom
 ```
 sudo picocom --b 19200 /dev/ttyUSB0
