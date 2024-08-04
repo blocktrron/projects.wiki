@@ -5,7 +5,7 @@ Auf diesm Switch hier issues mit dem einfügen, mit anderen testen
 
 ## Picocom
 ```
-sudo picocom --b 115200 /dev/ttyUSB0
+sudo picocom --b 19200 /dev/ttyUSB0
 ```
 ## Login
 user: `cisco` password: `cisco`
