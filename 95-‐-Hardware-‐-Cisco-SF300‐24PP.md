@@ -25,12 +25,12 @@ enable password Freifunk
 vlan 10
 vlan 20
 interface range fa1-12
-switchport mode accsess
+switchport mode access
 switchport access vlan 10
 no sh
 exit
 inter range fa12-24
-switchport mode accsess
+switchport mode access
 switchport access vlan 20
 exit
 no sh
