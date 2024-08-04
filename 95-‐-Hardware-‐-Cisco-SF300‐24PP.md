@@ -40,7 +40,7 @@ switchport trunk allowed vlan add all
 no sh
 exit
 exit
-copy running-config startup-config
+copy running-config startup-config y
 ```
 ```
 interface vlan 100
