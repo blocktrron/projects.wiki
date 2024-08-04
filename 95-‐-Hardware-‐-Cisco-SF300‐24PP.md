@@ -16,12 +16,6 @@ Das einfügen:
 ```
 conf t
 no password complexity enable
-line console
-password Freifunk
-line ssh
-password Freifunk
-exit
-enable password Freifunk
 vlan 10
 vlan 20
 interface range fa1-12
@@ -43,21 +37,11 @@ exit
 copy running-config startup-config
 y
 ```
-```
-interface vlan 100
-no sh
-ip address 10.1.0.10 /24
-y
-exit
-```
+
 ## Erklärung der Commands
 `conf t` wechselt in den Konfigurationsmodus
 
 `no password complexity enable` deaktiviert die Vorraussetzungen für Passwörter, dardurch ist das Passwort `Freifunk`möglich.
-
-`line console` geht in die Konfigurationseinstellungen für den Zugriff über Seriell.
-
-`line ssh` macht das gleiche für SSH.
 
 Mit `vlan 10`wird das VLAN 10 angelegt.
 
