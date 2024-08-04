@@ -56,8 +56,3 @@ Mit `vlan 10`wird das VLAN 10 angelegt.
 `switchport mode trunk`schaletet die Ports in den Trunk-Modus, damit kann man mehrere VLAN über ein Interface übertragen.
 `switchport trunk allowed vlan add all` fügt alle VLANs dem Trunk hinzu
 
-`interface vlan 100`legt ein Layer 3 VLAN an und geht in die Konfiguration für dieses.
-
-`ip address 10.1.0.10 /24` legt die IPv4-Adresse für dieses Interface fest.
-
-`copy running-config startup-config` kopiert die Konfiguration auf den Speicher
