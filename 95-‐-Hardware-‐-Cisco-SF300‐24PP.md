@@ -13,12 +13,12 @@ conf t
 no password complexity enable
 vlan 10
 vlan 20
-interface range fa1-12
+interface range fa1-11
 switchport mode access
 switchport access vlan 10
 no sh
 exit
-inter range fa12-24
+inter range fa13-23
 switchport mode access
 switchport access vlan 20
 no sh
@@ -28,6 +28,10 @@ switchport mode trunk
 switchport trunk allowed vlan add all
 no sh
 exit
+inter 12,24
+no sh
+switchport mode access
+switchport access vlan 30
 exit
 copy running-config startup-config
 y
