@@ -39,13 +39,15 @@ switchport mode trunk
 switchport trunk allowed vlan add all
 no sh
 exit
+copy running-config startup-config
+y
+```
+```
 interface vlan 100
 no sh
 ip address 10.1.0.10 /24
 y
 exit
-copy running-config startup-config
-y
 ```
 ## Erklärung der Commands
 `conf t` wechselt in den Konfigurationsmodus
