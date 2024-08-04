@@ -42,6 +42,7 @@ exit
 interface vlan 100
 no sh
 ip address 10.1.0.10 /24
+y
 exit
 copy running-config startup-config
 y
