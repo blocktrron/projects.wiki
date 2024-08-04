@@ -33,6 +33,7 @@ no sh
 switchport mode access
 switchport access vlan 30
 exit
+exit
 copy running-config startup-config
 y
 ```
