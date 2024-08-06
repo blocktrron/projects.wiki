@@ -209,3 +209,15 @@ You can now reboot the AP either by power-cycling or entering `reset` on the U-B
 A Script for bulk.installation of the APs with initramfs method exists.
 
 https://github.com/freifunk-darmstadt/ap3610-autoinstall
+
+## Installation an PoE Switch
+
+ Wenn Openwrt schon installiert
+
+```
+setenv flashwrite_openwrt 'setenv serverip 192.168.1.66; tftpboot 0x84000000 ap3610-sysupgrade.bin; erase 0xbf080000 +0xe00000; cp.b 0x84000000 0xbf080000 0xe00000'; saveenv; dhcp; run flashwrite_openwrt
+
+
+
+
+```
