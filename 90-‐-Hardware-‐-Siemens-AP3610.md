@@ -215,5 +215,5 @@ https://github.com/freifunk-darmstadt/ap3610-autoinstall
  Wenn Openwrt schon installiert
 
 ```
-setenv flashwrite_openwrt 'setenv serverip 192.168.1.66; tftpboot 0x84000000 ap3610-sysupgrade.bin; erase 0xbf080000 +0xe00000; cp.b 0x84000000 0xbf080000 0xe00000'; saveenv; run flashwrite_openwrt; reset
+setenv flashwrite_openwrt 'setenv serverip 192.168.1.1; tftpboot 0x84000000 ap3610-sysupgrade.bin; erase 0xbf080000 +0xe00000; cp.b 0x84000000 0xbf080000 0xe00000'; saveenv; run flashwrite_openwrt; reset
 ```
