@@ -854,3 +854,5 @@ None.
 Zwischen den Gebäuden wird Glasfaser genutzt.
 Innerhalb der Gebäude Hausverkabelung.
 Die Ursprünglich angeforderte Verkabelung auf den Dachboden, um von dort Richtfunk zu machen wurde nie umgesetzt.
+
+## Serverräume sind an einem großen Freifunkaufkleber zu erkennen.
