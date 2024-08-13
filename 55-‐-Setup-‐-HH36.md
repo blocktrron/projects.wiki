@@ -4,8 +4,10 @@ Im Keller sind zwei mal 100mbit DSL, jeweils ist ein Asus TUF AX4200 angeschloss
 In jeden Stockwerk ist ein 24-Port HP PoE Switch im Serverraum.
 ## APs
 In jedem Stockwerk (außer Keller) sind vier Siemens WS-AP3610.
+Darüber hinaus wurden in einige Räumen APs hinzugefügt, da in einigen Eckzimmern kein WIFI ankan. Die Zimmer mit einem installieren Router sind in der oberen Türecke mit einem Freifunk Darmstadt Aufkleber identifizierbar. Einige potentiell schlecht versorgten Zimmer wollten keinen WLAN router installiert bekommen. Einige Bewohner waren nicht anzutreffen.
 ## Verkabelung
 Die Dosen im Flur sind beschriftet.
+In den Zimmern von uns genutzte Dosen sind ebenfalls beschriftet.
 
 ## WiFi Channels
 
