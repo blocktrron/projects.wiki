@@ -1,5 +1,5 @@
 ## Uplink
- - Telekom 5G Empfänger
+ - Telekom 5G Empfänger im Gebäude 4165 3.OG
  - Neustarten über PoE Switch:
 ````bash
 ssh -J ffda-oob root@10.170.74.210
@@ -848,6 +848,9 @@ None.
 ````
 
 ## APs
+Üblicherweise sind die Router auf dem Flur installiert. Im Bereich der Gemeinschafträume (Bibliothek, Unterrichtsräume) sind auch Geräte in den Räumen aufgehangen worden.
 
 ## Verkabelung
-
+Zwischen den Gebäuden wird Glasfaser genutzt.
+Innerhalb der Gebäude Hausverkabelung.
+Die Ursprünglich angeforderte Verkabelung auf den Dachboden, um von dort Richtfunk zu machen wurde nie umgesetzt.
