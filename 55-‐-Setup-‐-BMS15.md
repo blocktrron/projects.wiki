@@ -1,5 +1,6 @@
 ## Uplink
 Aktuell geht der Uplink über den DSL-Anschluss (100mbit) von den Sozialarbeiter:innen, daneben ist ein Asus Tuf AX4200 als Offloader.
+Es existiert ein eigener DSL Anschluss, welcher auf Grund fehlender Zugangsdaten bisher nicht in Betrieb genommen wurde?
 ## Switch
 An den Offloader ist ein 100mbit non PoE Switch angeschlossen.
 ## APs
