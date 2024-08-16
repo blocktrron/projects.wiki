@@ -107,8 +107,14 @@ opkg update; opkg install telnet-bsd
 
 #### Telnet Zugriff
 
-```
+```bash
 telnet 192.168.225.1 2323
 ```
 
 Zum AT-Befehle Ausführen siehe [t5g-at-interface](https://github.com/freifunk-darmstadt/t5g-at-interface/)
+
+Sollte das Modem doppelte Zeichen ausspucken, lokales echo deaktivieren:
+
+```
+ATE0
+```
