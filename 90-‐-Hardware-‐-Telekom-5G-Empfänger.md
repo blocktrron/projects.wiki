@@ -97,3 +97,18 @@ Ansonsten sind in der `.glbcfg` Datei nicht die Gerätespezifischen einstellunge
 | `at+cereg?` | Status Mobilfunkverbindung (`+CEREG: 0,0` - nicht registriert nicht versucht zu verbinden) |
 | `at+cimi` | IMSI der SIM Karte |
 | `at+CPIN="1234"` | PIN der SIM Karte eingeben |
+
+### Telnet Zugang
+
+#### Install Telnet
+```
+opkg update; opkg install telnet-bsd
+```
+
+#### Telnet Zugriff
+
+```
+telnet 192.168.225.1 2323
+```
+
+Zum AT-Befehle Ausführen siehe [t5g-at-interface](https://github.com/freifunk-darmstadt/t5g-at-interface/)
