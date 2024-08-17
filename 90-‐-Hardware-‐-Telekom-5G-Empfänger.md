@@ -91,6 +91,8 @@ Ansonsten sind in der `.glbcfg` Datei nicht die Gerätespezifischen einstellunge
 
 ### AT Befehle
 
+Eine Vollständige Referenz der Unterstützten Modems ist [hier](https://github.com/freifunk-darmstadt/projects/blob/7791afce28a0e62f9f75f33cc40e8f95cf303bb3/documents/telekom-5g/Quectel_RG50xQ%26RM5xxQ_Series_AT_Commands_Manual_V1.1.1_Preliminary_20201009.pdf).
+
 | Befehl | Beschreibung |
 | ------ | ------------ |
 | `AT+CGDCONT?` | Dient der Abfrage der aktuellen APN Konfiguration, welche je nach zu nutzendem Provider abgefragt werden muss. |
