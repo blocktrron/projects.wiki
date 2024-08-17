@@ -97,6 +97,18 @@ Ansonsten sind in der `.glbcfg` Datei nicht die Gerätespezifischen einstellunge
 | `at+cereg?` | Status Mobilfunkverbindung (`+CEREG: 0,0` - nicht registriert nicht versucht zu verbinden) |
 | `at+cimi` | IMSI der SIM Karte |
 | `at+CPIN="1234"` | PIN der SIM Karte eingeben |
+| `AT+QENDC` | <cell-availability>,<net-availability>,<not_restricted>,<icon> |
+| `AT+QENG="servingcell"` | Informationen über verwendete 4G/5G Aggregation anzeigen |
+| `AT+QCAINFO` | Mögliche Aggregationsbänder |
+| `AT+QSCAN=3,1` | Suche 4G / 5G Zellen in der Nähe (Alle Netze) |
+| `AT+QENG="neighbourcell"` | Zeige Nachbarzellen (Aktuelles Netz) |
+| `AT+QNWCFG="up/down"` | Aktueller Datendurchsatz (Uplink / Downlink |
+| `AT+QNWCFG="lte_cell_id"` | Aktuelle 4G Cell-ID |
+| `AT+QNWCFG="nr5g_cell_id"` | Aktuelle 5G Cell-ID |
+| `AT+QNWCFG="data_path",1` | Reporting des aktuell verwendeten Datenträgers aktivieren |
+| `AT+QNWCFG="data_path"` | Aktuell verweneten Datenträger abrufen |
+| `AT+QNWPREFCFG="policy_band"` | Bandeinstellungen des Betreibers |
+| `AT+QNWPREFCFG="nr5g_disable_mode"` | Zeige an ob 5G deaktiviert ist (1 Nur Standalone ; 2 nur Non-Standalone ; 3 Beides akriviert) |
 
 ### Telnet Zugang
 
