@@ -112,6 +112,30 @@ Eine Vollständige Referenz der Unterstützten Modems ist [hier](https://github.
 | `AT+QNWPREFCFG="policy_band"` | Bandeinstellungen des Betreibers |
 | `AT+QNWPREFCFG="nr5g_disable_mode"` | Zeige an ob 5G deaktiviert ist (1 Nur Standalone ; 2 nur Non-Standalone ; 3 Beides akriviert) |
 
+### Verwendete und Mögliche Bänder
+
+In folgendem Beispiel ist zu sehen, dass das Gerät Band 3 4G und Band 78 5G verwendet. Verfügbar sind allerdings noch andere Bänder.
+
+```
+bash-3.2# /data/t5g-at 
+AT+QENG="servingcell"
+
++QENG: "servingcell","NOCONN"
++QENG: "LTE","FDD",262,01,2A54202,339,1300,3,5,5,5DC5,-75,-9,-46,5,10,40,-
++QENG: "NR5G-NSA",262,01,208,-94,9,-12,641760,78,11,1
+
+OK
+AT+QCAINFO
+
++QCAINFO: "PCC",1300,100,"LTE BAND 3",1,339,-76,-9,-47,3
++QCAINFO: "SCC",500,100,"LTE BAND 1",2,326,-83,-7,-54,7,0,-,-
++QCAINFO: "SCC",1444,50,"LTE BAND 3",2,155,-76,-9,-49,6,0,-,-
++QCAINFO: "SCC",641760,11,"NR5G BAND 78",208
+
+OK
+
+```
+
 ### Telnet Zugang
 
 #### Install Telnet
