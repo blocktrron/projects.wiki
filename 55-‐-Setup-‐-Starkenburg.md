@@ -4,13 +4,26 @@ Passiv POE Adapter muss noch ergänzt werden, um aus der Ferne ein Reset ausfüh
 
 ## Switche
 - Mesh VLANs
-  - 100
   - 101
   - 102
   - 103
   - 201
   - 202
   - 203
+
+## OOB
+
+zum TUF:
+```
+ssh -J jump@oob-jumphost.darmstadt.freifunk.net,root@10.170.74.185 root@fe80::ca7f:54ff:fe78:b796%eth0.1
+```
+
+Node mit USB zum switch:
+
+```
+ssh -J jump@oob-jumphost.darmstadt.freifunk.net,root@10.170.74.185,root@[fe80::ca7f:54ff:fe78:b796%%eth0.1] root@fd01:67c:2ed8:1002:9ade:d0ff:fedf:da18
+picocom /dev/ttyUSB0 -b 115200
+```
 
 ## APs
 
