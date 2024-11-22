@@ -25,6 +25,12 @@ ssh -J jump@oob-jumphost.darmstadt.freifunk.net,root@10.170.74.185,root@[fe80::c
 picocom /dev/ttyUSB0 -b 115200
 ```
 
+oob via TUF (sysupgrade, oob debuggen, ...):
+
+```
+ssh -J [2001:67c:2ed8:1002:ca7f:54ff:fe78:b796] fe80::9683:c4ff:fe3d:8504%br-wan
+```
+
 ## APs
 
 ## Verkabelung
