@@ -2,14 +2,18 @@
  - Telekom 5G Empfänger im Gebäude 4165 3.OG
  - Neustarten über PoE Switch:
 ````bash
-ssh -J ffda-oob root@10.170.74.210
+ssh -J jump@oob-jumphost.darmstadt.freifunk.net root@10.170.74.210
 picocom -b 9600 /dev/ttyUSB1
 admin
 vqfpnjEMbb5NpiMSPjPm
-reset
-y
-y
-# Ca. 5min Warten bis der Switch und der Telekom 5G Empfänger neu gestartet sind.
+set port inlinepower ge.1.41 admin off
+# wait a few seconds
+# see that it's off
+show port inlinepower ge.1.41
+set set port inlinepower ge.1.41 admin auto
+# check that it's back on
+show port inlinepower ge.1.41
+# Ca. 5min Warten bis der der Telekom 5G Empfänger neu gestartet ist.
 ````
 
 
