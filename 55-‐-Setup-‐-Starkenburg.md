@@ -13,6 +13,15 @@ Passiv POE Adapter muss noch ergänzt werden, um aus der Ferne ein Reset ausfüh
 
 ## OOB
 
+Reboot 5G Empfänger:
+
+```
+ssh -J jump@oob-jumphost.darmstadt.freifunk.net,root@10.170.74.185
+ip a a 192.168.225.20/24 dev eth0.1
+telnet 192.168.225.1 2323
+reboot # takes a while until the reboot begins and the telnet connection is closed
+```
+
 zum TUF:
 ```
 ssh -J jump@oob-jumphost.darmstadt.freifunk.net,root@10.170.74.185 root@fe80::ca7f:54ff:fe78:b796%eth0.1
@@ -30,6 +39,8 @@ oob via TUF (sysupgrade, oob debuggen, ...):
 ```
 ssh -J [2001:67c:2ed8:1002:ca7f:54ff:fe78:b796] fe80::9683:c4ff:fe3d:8504%br-wan
 ```
+
+
 
 ## APs
 
