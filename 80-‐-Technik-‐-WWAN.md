@@ -6,6 +6,32 @@ Das Mobilfunkinterface ist normalerweise `/dev/ttyUSB2`.
 
 Prüfen kann dieses indem command echo mittels `ATE<Enter>` aktiviert wird.
 
+## QMI (Qualcomm MSM Interface)
+
+QMI ermöglicht das steuern des modems. Hierfür wird bei OpenWrt `uqmi` verwendet.
+
+### Signalstärke anzeigen
+
+```
+uqmi -d /dev/cdc-wdm0 --get-signal-info
+```
+
+## eSIM
+
+OpenWrt unterstützt eSIM mittels physischen [eUICC Karten](https://shop.sysmocom.de/sysmoEUICC1-eUICC-for-consumer-eSIM-RSP/sysmoEUICC1).
+
+Hierfür wird das `lpac` Paket benötigt.
+
+ToDo: Commands.
+
+### Troubleshooting
+
+With some eUICC modem combinations you might require to powercycle the UIM slot using uqmi after changing the active profile. To do this, simply execute
+
+```
+uqmi -d /dev/cdc-wdm0 --uim-power-off --uim-slot=1; sleep 1; uqmi -d /dev/cdc-wdm0 --uim-power-on --uim-slot=1
+```
+
 ## Debugging
 
 Beim debugging von Verbindungsproblemen ist es sinnvoll, die nachrichten des Modems richtung Mobilfunknetzes zu protokollieren.
