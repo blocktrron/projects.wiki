@@ -4,6 +4,10 @@ Umkonfiguration des 5G Empfängers der Telekom.
 Ziel ist es das Hybrid 5G Modem, welches für den Einsatz mit dem Smart4 vorgesehen ist umzukonfigurieren, so dass auch andere Simkarten akzeptiert werden.
 Es wird am Beispiel der Telekom Simkarte vorgenommen. Für andere Provider müssen auch andere APNs gesetzt werden.
 
+### wichtiger Hinweis:
+Neue Versionen der Firmware unterbinden den Zugriff entsprechend dieser Anleitung. 
+Die Firmwareversion 010149.1.0.008.0 ist nicht mit dieser Anleitung kompatibel. Ab welcher Version konkret die Funktion weggefallen ist, kann nur getestet werden.
+
 
 ### Allgemeine Informationen:
 192.168.225.1/24 (DHCP Server Aktiv)
