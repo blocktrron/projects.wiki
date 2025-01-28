@@ -18,6 +18,21 @@ show port inlinepower ge.1.41
 
 
 ## Switche
+
+```
+ssh -J jump@oob-jumphost.darmstadt.freifunk.net root@10.170.74.4
+ip a a 192.168.82.5/24 dev eth0.1
+ssh admin@192.168.82.36
+```
+
+- 192.168.82.30: Pforte
+- 192.168.82.31: kelley-lb-sw1
+- 192.168.82.32: kelley-b4163-sw1
+- 192.168.82.34: kelley-b4164-sw1
+- 192.168.82.35: kelley-b4164-sw2
+- 192.168.82.36: kelley-b4165-sw1
+- 192.168.82.38: kelley-b4166-sw1
+
 ### kelley-b4165-sw1
 ````
 show vlan
