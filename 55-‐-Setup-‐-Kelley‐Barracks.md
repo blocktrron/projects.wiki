@@ -10,7 +10,7 @@ set port inlinepower ge.1.41 admin off
 # wait a few seconds
 # see that it's off
 show port inlinepower ge.1.41
-set set port inlinepower ge.1.41 admin auto
+set port inlinepower ge.1.41 admin auto
 # check that it's back on
 show port inlinepower ge.1.41
 # Ca. 5min Warten bis der der Telekom 5G Empfänger neu gestartet ist.
