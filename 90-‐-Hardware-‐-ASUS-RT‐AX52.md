@@ -14,7 +14,7 @@ Access the router setup page at http://192.168.50.1 .
 
 Complete the initial setup process as a `Wireless router` with `Dynamic IP` as the uplink type.
 
-Once the initial setup process is completed, Install the OpenWrt image ending in `.trx`.
+Navigate in the Left bar to `Administration`. Select in the Tabs on top `Firmware Upgrade`. At the bottom in small font you find the option `Manual Firmware Update`. Install the OpenWrt image ending in `.trx`.
 
 Wait for the device to reboot. This takes approximately 1 Minute.
 
