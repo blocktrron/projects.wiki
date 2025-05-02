@@ -10,15 +10,22 @@ Download an [OpenWrt Factory Image](https://downloads.openwrt.org/releases/24.10
 
 2. Press and hold the reset button while powering on the device. Wait until the Status LED is Orange and WPS LED green
 
- TODO: Add screeenshot
+![Screenshot From 2025-05-02 19-18-46](https://github.com/user-attachments/assets/8dd0d3c5-f081-46c3-ba40-e909393acf98)
+
 
 3. Connect your Computer to the LAN port of the router.
 
 4. Open a Browser and navigate to http://192.168.1.1/
 
+![Screenshot From 2025-05-02 19-19-52](https://github.com/user-attachments/assets/7a320c6f-c8ce-4840-a0de-e156760b85df)
+
+
 NOTE: The page might look slightly different depending on the version of the bootloader.
 
 5. Upload the OpenWrt factory image and wait until the device displays the Confirmation Page.
+
+![Screenshot From 2025-05-02 19-21-01](https://github.com/user-attachments/assets/60b38aa0-ace3-45e6-bd74-59b14cf15556)
+
 
 6. Wait till the device has started OpenWrt. This usually takes around 2 minutes.
 
