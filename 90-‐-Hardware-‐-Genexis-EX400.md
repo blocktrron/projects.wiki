@@ -4,6 +4,8 @@
 
 Download an [OpenWrt Factory Image](https://downloads.openwrt.org/releases/24.10.1/targets/ramips/mt7621/openwrt-24.10.1-ramips-mt7621-genexis_pulse-ex400-factory.bin) and the required Gluon sysupgrade image.
 
+NOTE: Sysupgrade image prior official availablility is here: https://files.darmstadt.freifunk.net/s/XwHS3z42F9QmN27
+
 ### Procedure
 
 1. Set your Device to have a static IP address in 192.168.1.0/24 which is not 192.168.1.1.
