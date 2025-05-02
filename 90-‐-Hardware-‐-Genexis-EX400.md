@@ -40,7 +40,12 @@ scp -O -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null gluon.bin roo
 8. Flash the upgrade using sysupgrade. You can execute on a local terminal
 
 ```
-ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null "/sbin/sysupgrade -n /tmp/gluon.bin
+ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null root@192.168.1.1 "/sbin/sysupgrade -n /tmp/gluon.bin"
+```
+
+The following message can be safely ignored.
+```
+Command failed: ubus call system sysupgrade { "prefix": "\/tmp\/root", "path": "\/tmp\/gluon.bin", "command": "\/lib\/upgrade\/do_stage2", "options": { "save_partitions": 1 } } (Connection failed)
 ```
 
 9. Wait till Gluon is installed.
