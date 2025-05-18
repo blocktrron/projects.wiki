@@ -31,16 +31,10 @@ NOTE: The page might look slightly different depending on the version of the boo
 
 6. Wait till the device has started OpenWrt. This usually takes around 2 minutes.
 
-7. Upload the sysupgrade image using scp form your computer. Assuming your terminal is in the directory where the file is located named `gluon.bin`
+7. Flash the upgrade using sysupgrade. You can execute on a local terminal
 
 ```
-scp -O -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null gluon.bin root@192.168.1.1:/tmp/gluon.bin
-```
-
-8. Flash the upgrade using sysupgrade. You can execute on a local terminal
-
-```
-ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null root@192.168.1.1 "/sbin/sysupgrade -n /tmp/gluon.bin"
+scp -O -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null gluon.bin root@192.168.1.1:/tmp/gluon.bin && ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null root@192.168.1.1 "/sbin/sysupgrade -n /tmp/gluon.bin"
 ```
 
 The following message can be safely ignored.
@@ -48,7 +42,7 @@ The following message can be safely ignored.
 Command failed: ubus call system sysupgrade { "prefix": "\/tmp\/root", "path": "\/tmp\/gluon.bin", "command": "\/lib\/upgrade\/do_stage2", "options": { "save_partitions": 1 } } (Connection failed)
 ```
 
-9. Wait till Gluon is installed.
+8. Wait till Gluon is installed.
 
 
 
