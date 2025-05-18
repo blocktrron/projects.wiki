@@ -49,3 +49,11 @@ Command failed: ubus call system sysupgrade { "prefix": "\/tmp\/root", "path": "
 ```
 
 9. Wait till Gluon is installed.
+
+
+
+----------------------------------------------
+
+```
+scp -O -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null gluon.bin root@192.168.1.1:/tmp/gluon.bin && ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null root@192.168.1.1 "/sbin/sysupgrade -n /tmp/gluon.bin"
+```
