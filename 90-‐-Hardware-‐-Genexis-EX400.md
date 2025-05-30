@@ -4,7 +4,7 @@
 
 Download an [OpenWrt Factory Image](https://downloads.openwrt.org/releases/24.10.1/targets/ramips/mt7621/openwrt-24.10.1-ramips-mt7621-genexis_pulse-ex400-factory.bin) and the required Gluon sysupgrade image.
 
-NOTE: Sysupgrade image prior official availablility is here: https://files.darmstadt.freifunk.net/s/jpSLnQiKWEXaYGy
+NOTE: Sysupgrade image prior official availablility is here: https://files.darmstadt.freifunk.net/s/i389noLBToKmEXe
 
 ### Procedure
 
