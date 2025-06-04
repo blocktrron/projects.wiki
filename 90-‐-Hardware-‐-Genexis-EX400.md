@@ -6,7 +6,7 @@ Download an [OpenWrt Factory Image](https://downloads.openwrt.org/releases/24.10
 
 NOTE: Sysupgrade image prior official availablility is here: https://firmware.darmstadt.freifunk.net/images/3.0.7/sysupgrade/gluon-ffda-3.0.7-genexis-pulse-ex400-sysupgrade.bin
 
-### Procedure
+### Manual Procedure
 
 1. Set your Device to have a static IP address in 192.168.1.0/24 which is not 192.168.1.1.
 
@@ -43,3 +43,7 @@ Command failed: ubus call system sysupgrade { "prefix": "\/tmp\/root", "path": "
 ```
 
 8. Wait till Gluon is installed.
+
+### Install via Bash Script
+
+https://github.com/herbetom/multiflash/blob/main/install-ex400.sh
