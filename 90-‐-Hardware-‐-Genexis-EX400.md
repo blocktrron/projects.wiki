@@ -6,8 +6,7 @@ Download an [OpenWrt Factory Image](https://downloads.openwrt.org/releases/24.10
 
 Download the Sysupgrade Image for the Device from your Community.
 
-NOTE: For Freifunk Darmstadt is the sysupgrade image, prior official availablility, here: https://firmware.darmstadt.freifunk.net/images/3.0.7/sysupgrade/gluon-ffda-3.0.7-genexis-pulse-ex400-sysupgrade.bin
-
+NOTE: For Freifunk Darmstadt the sysupgrade image is here: https://firmware.darmstadt.freifunk.net/?q=Genexis%20Pulse%20EX400
 
 ### Manual Procedure
 
