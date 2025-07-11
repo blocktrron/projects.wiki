@@ -63,7 +63,7 @@ ssh -J [2001:67c:2ed8:1002:ca7f:54ff:fe78:b796] fe80::9683:c4ff:fe3d:8504%br-wan
 | 2c4138dbfb24 | C26 |
 | 2c4138dbfb24 | C120 |
 | 1458d0667273 | C219 |
-| 5ggd88466872640 | 215 |
+| d88466872640 | 215 |
 | d88466be4950 | Serverraum |
 
 ## Verkabelung
