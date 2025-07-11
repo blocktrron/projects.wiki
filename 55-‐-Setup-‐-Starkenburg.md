@@ -52,19 +52,21 @@ ssh -J [2001:67c:2ed8:1002:ca7f:54ff:fe78:b796] fe80::9683:c4ff:fe3d:8504%br-wan
 ## APs
 | MAC | Raum |
 | ---- | ----- |
-| 843497b6e22c | 216 |
-| a0481c5546c5 | 217 |
-| a0481c5653df | 118 |
+| 843497b6e22c | C216 |
+| a0481c5546c5 | C217 |
+| a0481c5653df | C118 |
 | a0481c55849b | C117 |
 | e83935f12d46 | C119 |
 | 2c4138db0179 | C33-Infopoint |
 | 7446a08d141d | C13 |
 | 2c4138dbcbf9 | C15 |
 | 2c4138dbfb24 | C26 |
-| 2c4138dbfb24 | C120 |
+| 984be1e8f2cd | C120 |
 | 1458d0667273 | C219 |
-| d88466872640 | 215 |
+| d88466872640 | C215 |
 | d88466be4950 | Serverraum |
+
+Gebäude C wurde am 11.7.2025 auf POE Geräte umgestellt. (Fast ausschließlich HP)
 
 ## Verkabelung
 Gruselig. viele Dosen sind außer Funktion. 
