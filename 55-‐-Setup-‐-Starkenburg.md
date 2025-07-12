@@ -53,21 +53,21 @@ ssh -J [2001:67c:2ed8:1002:ca7f:54ff:fe78:b796] fe80::9683:c4ff:fe3d:8504%br-wan
 
 
 ## APs
-| MAC | Raum |
-| ---- | ----- |
-| 843497b6e22c | C216 |
-| a0481c5546c5 | C217 |
-| a0481c5653df | C118 |
-| a0481c55849b | C117 |
-| e83935f12d46 | C119 |
-| 2c4138db0179 | C33-Infopoint |
-| 7446a08d141d | C13 |
-| 2c4138dbcbf9 | C15 |
-| 2c4138dbfb24 | C26 |
-| 984be1e8f2cd | C120 |
-| 1458d0667273 | C219 |
-| d88466872640 | C215 |
-| d88466be4950 | Serverraum |
+| Name | Raum | IPv6 |
+| ---- | ----- | ---- |
+| 64293-sb-843497b6e22c-C216 | C216 | 2001:67c:2ed8:1002:8634:97ff:feb6:e22c |
+| 64293-sb-a0481c5546c5-C217 | C217 | 2001:67c:2ed8:1002:a248:1cff:fe55:46c5 |
+| 64293-sb-a0481c5653df-C118 | C118 | 2001:67c:2ed8:1002:a248:1cff:fe56:53df |
+| 64293-sb-a0481c55849b-C117 | C117 | 2001:67c:2ed8:1002:a248:1cff:fe55:849b |
+| 64293-sb-e83935f12d46-C119 | C119 | 2001:67c:2ed8:1002:ea39:35ff:fef1:2d46 |
+| 64293-sb-2c4138db0179-C33-Infopoint | C33-Infopoint | 2001:67c:2ed8:1002:2e41:38ff:fedb:0179 |
+| 64293-sb-7446a08d141d-C13 | C13 | 2001:67c:2ed8:1002:7646:a0ff:fe8d:141d |
+| 64293-sb-2c4138dbcbf9-C15 | C15 | 2001:67c:2ed8:1002:2e41:38ff:fedb:cbf9 |
+| 64293-sb-2c4138dbfb24-C26 | C26 | 2001:67c:2ed8:1002:2e41:38ff:fedb:fb24 |
+| 64293-sb-984be1e8f2cd-C120 | C120 | 2001:67c:2ed8:1002:9a4b:e1ff:fee8:f2cd |
+| 64293-sb-1458d0667273-C219 | C219 | 2001:67c:2ed8:1002:1658:d0ff:fe66:7273 |
+| 64293-sb-d88466872640-C215 | C215 | 2001:67c:2ed8:1002:da84:66ff:fe87:2640 |
+| 64293-d88466be4950-serverraum | Serverraum (Keller) | 2001:67c:2ed8:1002:da84:66ff:febe:4950 |
 
 Gebäude C wurde am 11.7.2025 auf POE Geräte umgestellt. (Fast ausschließlich HP)
 
