@@ -11,6 +11,9 @@ Passiv POE Adapter muss noch ergänzt werden, um aus der Ferne ein Reset ausfüh
   - 202
   - 203
 
+### Q4
+In Q4 ist einer der Cisco-Switche verbaut, Passwort und Username sind beides `cisco`. In der Konfiguration musste CDP und STP ausgeschaltet werden. An den Switch sind die Richtfunstrecken nach Q2 und das B Gebäude angebunden.
+
 ## OOB
 
 Reboot 5G Empfänger:
