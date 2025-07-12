@@ -81,3 +81,5 @@ Q4 wird über eine Richtfunkstrecke (Unifi Nanobeam AC gen2) von dem B-Gebäude 
 * Login:`freifunk` Passwort: `freifunk1!`
 * Richtfunk-SSID: `sb104-sbq4.ffda.io`
 * Richtfunk-Passwort: `freifunk`
+### Q4 <--> Q2
+Q2 wird zusätzlich zum Wifi-Mesh über eine Richtfunkstrecke (Unifi Nanobeam AC gen2) von Q4 angebunden. 
