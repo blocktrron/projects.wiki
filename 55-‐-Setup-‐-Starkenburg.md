@@ -53,6 +53,8 @@ ssh -J [2001:67c:2ed8:1002:ca7f:54ff:fe78:b796] fe80::9683:c4ff:fe3d:8504%br-wan
 
 
 ## APs
+### C-Gebäude
+Gebäude C wurde am 11.7.2025 auf POE Geräte umgestellt. (Fast ausschließlich HP)
 | Name | Raum | IPv6 |
 | ---- | ----- | ---- |
 | 64293-sb-843497b6e22c-C216 | C216 | 2001:67c:2ed8:1002:8634:97ff:feb6:e22c |
@@ -68,8 +70,6 @@ ssh -J [2001:67c:2ed8:1002:ca7f:54ff:fe78:b796] fe80::9683:c4ff:fe3d:8504%br-wan
 | 64293-sb-1458d0667273-C219 | C219 | 2001:67c:2ed8:1002:1658:d0ff:fe66:7273 |
 | 64293-sb-d88466872640-C215 | C215 | 2001:67c:2ed8:1002:da84:66ff:fe87:2640 |
 | 64293-d88466be4950-serverraum | Serverraum (Keller) | 2001:67c:2ed8:1002:da84:66ff:febe:4950 |
-
-Gebäude C wurde am 11.7.2025 auf POE Geräte umgestellt. (Fast ausschließlich HP)
 
 ## Verkabelung
 Gruselig. viele Dosen sind außer Funktion. 
