@@ -78,6 +78,6 @@ Die genutzten Dosen haben teilweise nicht alle Adern funktionstüchtig.
 ## Richtfunk
 ### B-Gebäude <--> Q4
 Q4 wird über eine Richtfunkstrecke (Unifi Nanobeam AC gen2) von dem B-Gebäude angebunden. Die Seite am B-Gebäude spielt Access-Point. 
-Login:`freifunk` Passwort: `freifunk1!`
-Richtfunk-SSID: `sb104-sbq4.ffda.io`
-Richtfunk-Passwort: `freifunk`
+* Login:`freifunk` Passwort: `freifunk1!`
+* Richtfunk-SSID: `sb104-sbq4.ffda.io`
+* Richtfunk-Passwort: `freifunk`
