@@ -74,3 +74,10 @@ Gebäude C wurde am 11.7.2025 auf POE Geräte umgestellt. (Fast ausschließlich 
 ## Verkabelung
 Gruselig. viele Dosen sind außer Funktion. 
 Die genutzten Dosen haben teilweise nicht alle Adern funktionstüchtig.
+
+## Richtfunk
+### B-Gebäude <--> Q4
+Q4 wird über eine Richtfunkstrecke (Unifi Nanobeam AC gen2) von dem B-Gebäude angebunden. Die Seite am B-Gebäude spielt Access-Point. 
+Login:`freifunk` Passwort: `freifunk1!`
+Richtfunk-SSID: `sb104-sbq4.ffda.io`
+Richtfunk-Passwort: `freifunk`
