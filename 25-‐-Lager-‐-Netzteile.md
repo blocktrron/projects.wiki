@@ -17,5 +17,5 @@ Netzteile sind in zwei Kisten sortiert
  - Obere Kiste: 12V
  - Untere Kiste: Sonstige / AVM / 5V
 
-Netzteile aus der oberen Kiste sind vom Stecker mit den meisten Routern Kompatibel.
+Netzteile aus der oberen Kiste sind vom Stecker mit den meisten Routern kompatibel.
 
