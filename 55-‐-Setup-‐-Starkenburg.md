@@ -15,7 +15,7 @@ Passiv POE Adapter muss noch ergänzt werden, um aus der Ferne ein Reset ausfüh
 In Q4 ist einer der Cisco-Switche verbaut, Passwort und Username sind beides `cisco`. In der Konfiguration musste CDP und STP ausgeschaltet werden. An den Switch sind die Richtfunstrecken nach Q2 und das B Gebäude angebunden.
 
 ### Q1
-In Q4 ist einer der Cisco-Switche verbaut, Passwort und Username sind beides `cisco`. In der Konfiguration musste CDP und STP ausgeschaltet werden. Aktuell ist noch zusätzlich ein 5-Port PoE Switch installiert, Kabel teilweise zu kurz sind.
+In Q4 ist einer der Cisco-Switche verbaut, Passwort und Username sind beides `cisco`. In der Konfiguration musste CDP und STP ausgeschaltet werden. Aktuell ist noch zusätzlich ein 5-Port PoE Switch installiert, da Kabel teilweise zu kurz sind.
 
 ## OOB
 
