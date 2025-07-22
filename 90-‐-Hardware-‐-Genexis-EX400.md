@@ -10,7 +10,7 @@ NOTE: For Freifunk Darmstadt the sysupgrade image is here: https://firmware.darm
 
 ### Manual Procedure
 
-1. Set your Device to have a static IP address in 192.168.1.0/24 which is not 192.168.1.1.
+1. Set your Computer to have a static IP address in 192.168.1.0/24 which is not 192.168.1.1.
 
 2. Press and hold the reset button while powering on the device. Wait until the Status LED is Orange and WPS LED green
 
