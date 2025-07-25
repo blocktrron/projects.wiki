@@ -9,7 +9,7 @@ Passiv POE Adapter muss noch ergänzt werden, um aus der Ferne ein Reset ausfüh
   - 103
   - 201
   - 202
-  - 203
+  - 203 (Q1-Q4)
 
 ### Q4
 In Q4 ist einer der Cisco-Switche verbaut, Passwort und Username sind beides `cisco`. In der Konfiguration musste CDP und STP ausgeschaltet werden. An den Switch sind die Richtfunstrecken nach Q2 und das B Gebäude angebunden.
@@ -56,6 +56,11 @@ ssh -J [2001:67c:2ed8:1002:ca7f:54ff:fe78:b796] fe80::9683:c4ff:fe3d:8504%br-wan
 
 
 ## APs
+### B-Gebäude
+| Name | Raum | Port |
+| ---- | ---- | ---- |
+| 64293-sb-44d4378bff98-switch-b104 | Server Raum | fa11 |
+
 ### C-Gebäude
 Gebäude C wurde am 11.7.2025 auf POE Geräte umgestellt. (Fast ausschließlich HP)
 | Name | Raum | IPv6 |
@@ -84,5 +89,7 @@ Q4 wird über eine Richtfunkstrecke (Unifi Nanobeam AC gen2) von dem B-Gebäude 
 * Login:`freifunk` Passwort: `freifunk1!`
 * Richtfunk-SSID: `sb104-sbq4.ffda.io`
 * Richtfunk-Passwort: `freifunk`
+* B-Gebäude Switch Port `fastethernet12`
+
 ### Q4 <--> Q2
 Q2 wird zusätzlich zum Wifi-Mesh über eine Richtfunkstrecke (Unifi Nanobeam AC gen2) von Q4 angebunden. 
