@@ -29,8 +29,9 @@ In der Villa Tann ist alles mögliche an APs verbaut, die meisten APs sind bei d
 | Net 2/2 | OK | 10
 | Net 3/7 | OK | 11 | Neu angeschlossen -> 64295-20b399b5ee69-ap11
 | --- | --- | 12 | Kein Zugang
-| Net 2/4 | OK | 14
-| Net 1/6 | OK | 15
+| Net 2/4 | OK | 14 | 64295-tann-ap14-dose2-4
+| Net 1/6 | OK | 15 |
+| Net 2/6 | OK | 15 | 64295-tann-ap15-dose2-6
 | --- | Fehlerhaft | R15 | zweite Dose im Raum
 | --- | --- | 20 | Kein Zugang, Feedback vom Bewohner: Wlan gut!
 | --- | --- | 21 | Kein Zugang
@@ -42,7 +43,7 @@ In der Villa Tann ist alles mögliche an APs verbaut, die meisten APs sind bei d
 | --- | --- | 27 | Keine Dose im Raum |
 | Net 1/11 | OK | 28 |
 | --- | --- | 29 | Nicht verbunden(?)
-| Net 2/16 | OK | 30 |
-| Net 2/11 | OK | 31 |
+| Net 2/16 | OK | 30 | 64295-tann-ap30-dose2-16 |
+| Net 2/11 | OK | 31 | 
 ## Sonstiges
 Hausschuhe mitnehmen, die Bewohner:innen mögen es nicht wenn man mit Straßenschuhen ins Zimmer geht.
