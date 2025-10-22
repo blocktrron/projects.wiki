@@ -1,3 +1,6 @@
+## Q Gebäude
+Falls in Q1 mehrere APs ausfallen, Switch neustarten und auf Hitzeproblem hinweisen. (Heizung läuft die ganze Zeit.)
+
 ## Uplink
  - Telekom 5G Empfänger im Gebäude 4165 3.OG
  - Neustarten über PoE Switch:
