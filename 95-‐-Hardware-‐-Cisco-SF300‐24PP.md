@@ -56,3 +56,6 @@ Mit `vlan 10`wird das VLAN 10 angelegt.
 `switchport mode trunk`schaletet die Ports in den Trunk-Modus, damit kann man mehrere VLAN über ein Interface übertragen.
 `switchport trunk allowed vlan add all` fügt alle VLANs dem Trunk hinzu
 
+## Factory Reset
+Reset-Button für 10s im Betrieb halten.
+
