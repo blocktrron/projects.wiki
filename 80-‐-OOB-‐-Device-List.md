@@ -1,4 +1,5 @@
  - oob3: Starkenburg
+ - OBB 10.170.74.14 Starkeburg Holzhäuser Richtfunkstrecke
  - oob8: GGW3
  - oob12: HH36
  - oob13: Kelly - Gebäude 4164 - Raum 214
