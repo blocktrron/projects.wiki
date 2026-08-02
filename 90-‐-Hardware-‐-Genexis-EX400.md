@@ -8,6 +8,8 @@ Download the Sysupgrade Image for the Device from your Community.
 
 NOTE: For Freifunk Darmstadt the sysupgrade image is here: https://firmware.darmstadt.freifunk.net/images/stable/sysupgrade/gluon-ffda-3.0.8-genexis-pulse-ex400-sysupgrade.bin
 
+rename the Sysupgrade Image to "gluon.bin".
+
 ### Manual Procedure
 
 1. Set your Computer to have a static IP address in 192.168.1.0/24 which is not 192.168.1.1.
