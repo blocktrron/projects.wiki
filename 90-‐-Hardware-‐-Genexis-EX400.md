@@ -8,7 +8,7 @@ Download the Sysupgrade Image for the Device from your Community.
 
 NOTE: For Freifunk Darmstadt the sysupgrade image is here: https://firmware.darmstadt.freifunk.net/images/stable/sysupgrade/gluon-ffda-3.0.8-genexis-pulse-ex400-sysupgrade.bin
 
-rename the Sysupgrade Image to "gluon.bin".
+Rename the Sysupgrade Image to "gluon.bin".
 
 ### Manual Procedure
 
@@ -35,7 +35,7 @@ NOTE: The page might look slightly different depending on the version of the boo
 
 6. Wait till the device has started OpenWrt. This usually takes around 2 minutes.
 
-7. Flash the upgrade using sysupgrade. You can execute on a local terminal
+7. Flash the upgrade using sysupgrade. You can execute on a local terminal after you changed into the directory where is the downloaded image could be found.
 
 ```
 scp -O -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null gluon.bin root@192.168.1.1:/tmp/gluon.bin && ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null root@192.168.1.1 "/sbin/sysupgrade -n /tmp/gluon.bin"
