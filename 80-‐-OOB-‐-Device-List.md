@@ -1,3 +1,8 @@
+Doku der Simkarten bei https://portal.1nce.com/portal/customer/dashboard
+oder in Grafana
+
+
+
  - oob3: Starkenburg
  - OBB 10.170.74.14 Starkeburg Holzhäuser Richtfunkstrecke
  - oob8: GGW3
